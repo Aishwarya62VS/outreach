@@ -1,0 +1,16 @@
+[
+  {
+    "recipientEmail": "akhil.joshi@razorpay.com",
+    "recipientName": "Akhil",
+    "companyDomain": "razorpay.com",
+    "status": "failed",
+    "error": "Request failed with status code 404"
+  },
+  {
+    "recipientEmail": "dhaval.jariwala@razorpay.com",
+    "recipientName": "Dhaval",
+    "companyDomain": "razorpay.com",
+    "status": "failed",
+    "error": "Request failed with status code 404"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "domain": "razorpay.com",
+    "companyName": "Razorpay",
+    "source": "ocean"
+  },
+  {
+    "domain": "cashfree.com",
+    "companyName": "Cashfree Payments",
+    "source": "ocean"
+  },
+  {
+    "domain": "adyen.com",
+    "companyName": "Adyen",
+    "source": "ocean"
+  },
+  {
+    "domain": "rapyd.net",
+    "companyName": "Rapyd",
+    "source": "ocean"
+  },
+  {
+    "domain": "wepay.com",
+    "companyName": "WePay",
+    "source": "ocean"
+  },
+  {
+    "domain": "payer.eu",
+    "companyName": "Payer Financial Services AB",
+    "source": "ocean"
+  },
+  {
+    "domain": "dlocal.com",
+    "companyName": "DLocal",
+    "source": "ocean"
+  },
+  {
+    "domain": "paytabs.com",
+    "companyName": "PayTabs",
+    "source": "ocean"
+  },
+  {
+    "domain": "bluesnap.com",
+    "companyName": "BlueSnap",
+    "source": "ocean"
+  },
+  {
+    "domain": "gocardless.com",
+    "companyName": "GoCardless",
+    "source": "ocean"
+  }
+]

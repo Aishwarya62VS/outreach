@@ -1,0 +1,16 @@
+[
+  {
+    "companyDomain": "razorpay.com",
+    "recipientName": "Akhil",
+    "recipientEmail": "akhil.joshi@razorpay.com",
+    "subject": "Connecting with Razorpay leaders",
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n</head>\n<body style=\"font-family: Arial, sans-serif; line-height: 1.6; color: #333;\">\n  <p>Hi Akhil,</p>\n  \n  <p>I came across your profile and was impressed by your background at <strong>Razorpay</strong>.</p>\n  \n  <p>We work with scaling B2B companies to improve how they identify and connect with decision makers. I think there might be a fit here.</p>\n  \n  <p>Would you be open to a brief 15-minute call next week to explore? No pressure if the timing doesn't work.</p>\n  \n  <p>\n    Best,<br/>\n    <strong>Outreach Engine</strong>\n  </p>\n</body>\n</html>"
+  },
+  {
+    "companyDomain": "razorpay.com",
+    "recipientName": "Dhaval",
+    "recipientEmail": "dhaval.jariwala@razorpay.com",
+    "subject": "Connecting with Razorpay leaders",
+    "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n</head>\n<body style=\"font-family: Arial, sans-serif; line-height: 1.6; color: #333;\">\n  <p>Hi Dhaval,</p>\n  \n  <p>I came across your profile and was impressed by your background at <strong>Razorpay</strong>.</p>\n  \n  <p>We work with scaling B2B companies to improve how they identify and connect with decision makers. I think there might be a fit here.</p>\n  \n  <p>Would you be open to a brief 15-minute call next week to explore? No pressure if the timing doesn't work.</p>\n  \n  <p>\n    Best,<br/>\n    <strong>Outreach Engine</strong>\n  </p>\n</body>\n</html>"
+  }
+]
